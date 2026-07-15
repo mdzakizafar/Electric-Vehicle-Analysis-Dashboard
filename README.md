@@ -1,186 +1,253 @@
+<div align="center">
+
 # ⚡ Electric Vehicle Analysis Dashboard
+
+### Interactive Electric Vehicle Data Analysis Using Microsoft Power BI
+
+<img src="images/ev-dashboard-banner.png" alt="Electric Vehicle Analysis Dashboard Banner" width="100%">
+
+<br><br>
+
+![Power BI](https://img.shields.io/badge/Power%20BI-Interactive%20Dashboard-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)
+![Power Query](https://img.shields.io/badge/Power%20Query-Data%20Transformation-217346?style=for-the-badge)
+![DAX](https://img.shields.io/badge/DAX-Data%20Analysis-0078D4?style=for-the-badge)
+![Data Analytics](https://img.shields.io/badge/Data-Analytics-6A5ACD?style=for-the-badge)
+![Dashboard](https://img.shields.io/badge/Interactive-Dashboard-FF6F00?style=for-the-badge)
+
+<br>
+
+**An interactive Power BI dashboard developed to analyze electric vehicle adoption, manufacturers, vehicle types, model-year trends, electric range, and geographical distribution.**
+
+</div>
+
+---
 
 ## 📌 Project Overview
 
-The **Electric Vehicle Analysis Dashboard** is an interactive data visualization project developed using **Microsoft Power BI**.
+The **Electric Vehicle Analysis Dashboard** is an interactive Business Intelligence project developed using **Microsoft Power BI**.
 
-The project analyzes electric vehicle data to identify important trends, patterns, and insights related to electric vehicle adoption. The dashboard transforms raw EV data into meaningful and interactive visualizations, making it easier to understand vehicle distribution, manufacturers, models, electric ranges, vehicle types, and regional adoption.
+The project transforms raw electric vehicle data into meaningful insights through data cleaning, transformation, analysis, and interactive visualization.
 
-This project demonstrates skills in **data cleaning, data transformation, data modeling, DAX, data analysis, and dashboard development**.
+The dashboard helps users understand:
+
+* ⚡ Overall electric vehicle adoption
+* 🔋 Distribution of Battery Electric Vehicles
+* 🔌 Distribution of Plug-in Hybrid Electric Vehicles
+* 🏭 Leading electric vehicle manufacturers
+* 🚘 Popular electric vehicle models
+* 📅 Growth of electric vehicles by model year
+* 🗺️ Geographical distribution of electric vehicles
+* 📏 Average electric driving range
+
+---
+
+## 🖥️ Dashboard Preview
+
+<div align="center">
+
+<img src="images/ev-dashboard.png" alt="Electric Vehicle Analysis Power BI Dashboard" width="100%">
+
+<br>
+
+### 📊 Interactive Electric Vehicle Analytics Dashboard
+
+</div>
+
+> The dashboard provides an interactive overview of electric vehicle trends using KPI cards, charts, maps, filters, and slicers.
+
+---
+
+## 📊 Key Performance Indicators
+
+<div align="center">
+
+|         🚘 Total Vehicles         |    📏 Average Electric Range   |          🔋 Total BEVs          |             🔌 Total PHEVs             |
+| :-------------------------------: | :----------------------------: | :-----------------------------: | :------------------------------------: |
+| Total number of electric vehicles | Average electric driving range | Total Battery Electric Vehicles | Total Plug-in Hybrid Electric Vehicles |
+
+</div>
+
+The dashboard also analyzes:
+
+* 🔋 BEV percentage
+* 🔌 PHEV percentage
+* 🏭 Top vehicle manufacturers
+* 🚘 Most popular EV models
+* 📅 Electric vehicle growth over time
+* 🗺️ Vehicle distribution by location
 
 ---
 
 ## 🎯 Project Objectives
 
-The main objectives of this project are:
+✔ Analyze the overall growth and adoption of electric vehicles
 
-* Analyze the growth and adoption of electric vehicles.
-* Determine the total number of electric vehicles in the dataset.
-* Compare Battery Electric Vehicles and Plug-in Hybrid Electric Vehicles.
-* Identify the most popular electric vehicle manufacturers.
-* Analyze the most commonly used electric vehicle models.
-* Examine electric vehicle distribution by location.
-* Analyze vehicle trends based on model year.
-* Evaluate the average electric range of vehicles.
-* Identify important patterns using interactive visualizations.
+✔ Calculate the total number of electric vehicles
 
----
+✔ Determine the average electric range
 
-## 📊 Dashboard Preview
+✔ Compare Battery Electric Vehicles and Plug-in Hybrid Electric Vehicles
 
-The dashboard provides an interactive overview of electric vehicle data using:
+✔ Identify leading electric vehicle manufacturers
 
-* KPI cards
-* Bar charts
-* Line charts
-* Donut charts
-* Map visualizations
-* Tables
-* Filters and slicers
+✔ Analyze the most popular electric vehicle models
 
-> Add a screenshot of the Power BI dashboard to the repository and display it in this section.
+✔ Examine vehicle growth according to model year
 
-Example:
+✔ Visualize geographical electric vehicle distribution
 
-```markdown
-![Electric Vehicle Analysis Dashboard](dashboard.png)
-```
+✔ Build an interactive and user-friendly Power BI dashboard
 
 ---
 
-## 📈 Key Performance Indicators
+## 🔍 Dashboard Analysis
 
-The dashboard includes important KPIs such as:
+<table>
+<tr>
+<td width="50%">
 
-| KPI                    | Description                                      |
-| ---------------------- | ------------------------------------------------ |
-| Total Vehicles         | Total number of electric vehicles in the dataset |
-| Average Electric Range | Average distance electric vehicles can travel    |
-| Total BEVs             | Total number of Battery Electric Vehicles        |
-| BEV Percentage         | Percentage of Battery Electric Vehicles          |
-| Total PHEVs            | Total number of Plug-in Hybrid Electric Vehicles |
-| PHEV Percentage        | Percentage of Plug-in Hybrid Electric Vehicles   |
+### 📅 Vehicles by Model Year
 
----
+Analyzes changes in electric vehicle adoption according to model year.
 
-## 🚗 Electric Vehicle Types
+**Helps identify:**
 
-The analysis mainly includes two types of electric vehicles:
+* EV growth over time
+* Years with high EV adoption
+* Recent market trends
 
-### 🔋 Battery Electric Vehicle — BEV
+</td>
 
-Battery Electric Vehicles operate entirely using electric power stored in rechargeable batteries.
+<td width="50%">
 
-### 🔌 Plug-in Hybrid Electric Vehicle — PHEV
+### 🏭 Vehicles by Manufacturer
 
-Plug-in Hybrid Electric Vehicles use both an electric motor and a conventional fuel-powered engine.
+Compares manufacturers according to the total number of registered electric vehicles.
 
----
-
-## 📊 Dashboard Visualizations
-
-### 📅 Total Vehicles by Model Year
-
-Analyzes the growth and distribution of electric vehicles according to their model year.
-
-This visualization helps identify:
-
-* Growth in electric vehicle adoption
-* Changes in EV popularity over time
-* Years with the highest number of registered vehicles
-
-### 🗺️ Total Vehicles by Location
-
-Displays the geographical distribution of electric vehicles.
-
-This visualization helps identify:
-
-* Locations with high EV adoption
-* Regional electric vehicle trends
-* Areas with lower EV adoption
-
-### 🏭 Total Vehicles by Manufacturer
-
-Compares electric vehicle manufacturers based on their total number of vehicles.
-
-This analysis helps identify:
+**Helps identify:**
 
 * Leading EV manufacturers
 * Popular automotive brands
 * Manufacturer market distribution
 
-### 🚘 Total Vehicles by Model
+</td>
+</tr>
 
-Displays the most commonly used electric vehicle models.
+<tr>
+<td width="50%">
 
-This visualization helps identify:
+### 🗺️ Vehicles by Location
 
-* Popular electric vehicle models
-* Models with higher adoption
-* Consumer preferences
+Displays the geographical distribution of electric vehicles.
 
-### 🔋 Vehicles by Electric Vehicle Type
+**Helps identify:**
 
-Compares:
+* Areas with high EV adoption
+* Regional EV trends
+* Differences among locations
 
-* Battery Electric Vehicles — BEVs
-* Plug-in Hybrid Electric Vehicles — PHEVs
+</td>
 
-This visualization shows the contribution and percentage of each vehicle category.
+<td width="50%">
 
-### 🌱 Vehicles by Clean Alternative Fuel Vehicle Eligibility
+### 🚘 Vehicles by Model
 
-Analyzes electric vehicles according to their Clean Alternative Fuel Vehicle eligibility status.
+Analyzes the most commonly registered electric vehicle models.
 
----
+**Helps identify:**
 
-## 🛠️ Tools and Technologies Used
+* Popular EV models
+* Customer preferences
+* Leading vehicle models
 
-| Tool or Technology  | Purpose                                      |
-| ------------------- | -------------------------------------------- |
-| Microsoft Power BI  | Dashboard development and data visualization |
-| Power Query         | Data cleaning and transformation             |
-| DAX                 | Creating calculated measures and KPIs        |
-| Microsoft Excel/CSV | Dataset storage and management               |
-| Data Modeling       | Organizing data and creating relationships   |
-| Git                 | Version control                              |
-| GitHub              | Project hosting and documentation            |
+</td>
+</tr>
+</table>
 
 ---
 
-## 🧹 Data Cleaning and Preparation
+## 🔋 Electric Vehicle Categories
+
+<table>
+<tr>
+<td width="50%" align="center">
+
+### 🔋 Battery Electric Vehicle
+
+**BEV**
+
+Battery Electric Vehicles operate entirely using electricity stored in rechargeable batteries.
+
+</td>
+
+<td width="50%" align="center">
+
+### 🔌 Plug-in Hybrid Electric Vehicle
+
+**PHEV**
+
+Plug-in Hybrid Electric Vehicles use both an electric motor and a conventional fuel-powered engine.
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🛠️ Technology Stack
+
+| Technology            | Purpose                                     |
+| --------------------- | ------------------------------------------- |
+| 📊 Microsoft Power BI | Interactive dashboard development           |
+| 🔄 Power Query        | Data cleaning and transformation            |
+| 🧮 DAX                | Measures, calculations, and KPI development |
+| 📈 Data Visualization | Presenting trends and insights              |
+| 🗂️ Data Modeling     | Structuring and organizing data             |
+| 📄 CSV/Excel          | Dataset storage and management              |
+| 🐙 GitHub             | Project hosting and documentation           |
+
+---
+
+## 🧹 Data Cleaning and Transformation
 
 The dataset was cleaned and transformed using **Power Query** before creating the dashboard.
 
-The data preparation process included:
+The data-preparation process included:
 
-* Removing unnecessary columns
-* Checking for missing values
-* Handling null values
-* Removing duplicate records
-* Correcting column data types
-* Renaming columns for better readability
-* Standardizing categorical values
-* Preparing numerical columns for analysis
-* Creating calculated columns and measures
+* ✔ Checking for missing values
+* ✔ Handling null values
+* ✔ Identifying duplicate records
+* ✔ Removing unnecessary columns
+* ✔ Correcting column data types
+* ✔ Renaming columns for readability
+* ✔ Standardizing categorical values
+* ✔ Formatting numerical attributes
+* ✔ Preparing data for analysis
+* ✔ Creating calculated columns and measures
 
 ---
 
 ## 🧮 DAX Measures
 
-DAX measures were used to calculate important dashboard metrics.
+DAX measures were created to calculate important dashboard metrics.
 
-Example measures:
+### 🚘 Total Vehicles
 
 ```DAX
 Total Vehicles =
 COUNTROWS('Electric Vehicle Data')
 ```
 
+### 📏 Average Electric Range
+
 ```DAX
 Average Electric Range =
-AVERAGE('Electric Vehicle Data'[Electric Range])
+AVERAGE(
+    'Electric Vehicle Data'[Electric Range]
+)
 ```
+
+### 🔋 Total Battery Electric Vehicles
 
 ```DAX
 Total BEV =
@@ -191,6 +258,8 @@ CALCULATE(
 )
 ```
 
+### 🔌 Total Plug-in Hybrid Electric Vehicles
+
 ```DAX
 Total PHEV =
 CALCULATE(
@@ -199,6 +268,8 @@ CALCULATE(
         = "Plug-in Hybrid Electric Vehicle (PHEV)"
 )
 ```
+
+### 🔋 BEV Percentage
 
 ```DAX
 BEV Percentage =
@@ -209,6 +280,8 @@ DIVIDE(
 ) * 100
 ```
 
+### 🔌 PHEV Percentage
+
 ```DAX
 PHEV Percentage =
 DIVIDE(
@@ -218,140 +291,152 @@ DIVIDE(
 ) * 100
 ```
 
+> Update the table and column names if they are different in your Power BI project.
+
 ---
 
-## 📂 Project Structure
+## 📂 Repository Structure
 
 ```text
 Electric-Vehicle-Analysis-Dashboard/
 │
-├── Electric Vehicle Analysis Dashboard.pbix
-├── Electric Vehicle Dataset.csv
-├── dashboard.png
-└── README.md
+├── 📊 Electric Vehicle Analysis Dashboard.pbix
+├── 📄 Electric Vehicle Dataset.csv
+│
+├── 📁 images/
+│   ├── ev-dashboard-banner.png
+│   └── ev-dashboard.png
+│
+└── 📘 README.md
 ```
-
-> The actual filenames may differ depending on the files available in the repository.
 
 ---
 
 ## 💡 Key Insights
 
-The dashboard can help identify the following insights:
+⚡ Electric vehicle adoption has increased significantly across recent model years.
 
-* Electric vehicle adoption has increased significantly over recent model years.
-* Battery Electric Vehicles represent a major category in the EV market.
-* Some manufacturers contribute a significantly larger number of electric vehicles than others.
-* A small number of popular models account for a large portion of EV adoption.
-* Electric vehicle adoption varies across different geographical locations.
-* Electric range differs significantly among manufacturers and vehicle models.
-* Interactive filters make it easier to perform detailed analysis based on different attributes.
+🔋 Battery Electric Vehicles represent a major category in the electric vehicle market.
+
+🏭 A limited number of manufacturers contribute a large proportion of registered electric vehicles.
+
+🚘 Some electric vehicle models have significantly higher adoption than others.
+
+🗺️ Electric vehicle adoption varies across different geographical locations.
+
+📏 Electric driving range differs among manufacturers and vehicle models.
+
+📊 Interactive filters allow users to explore electric vehicle trends from multiple perspectives.
 
 ---
 
-## ▶️ How to Use the Dashboard
+## 🎛️ Interactive Dashboard Features
 
-### 1. Clone the repository
+The dashboard provides several interactive features:
+
+* 📅 Model-year filters
+* 🏭 Manufacturer filters
+* 🚘 Vehicle-model filters
+* 🔋 Electric vehicle-type filters
+* 🗺️ Location-based analysis
+* 📊 Interactive charts
+* 🔄 Cross-filtering among visualizations
+* 💡 Dynamic insights
+
+---
+
+## ▶️ Explore the Project
+
+<div align="center">
+
+### Download the Power BI file and explore the complete interactive dashboard
+
+[![View Repository](https://img.shields.io/badge/View-GitHub%20Repository-181717?style=for-the-badge\&logo=github)](https://github.com/mdzakizafar/Electric-Vehicle-Analysis-Dashboard)
+
+</div>
+
+---
+
+## 🚀 How to Use the Dashboard
+
+### 1️⃣ Clone the repository
 
 ```bash
 git clone https://github.com/mdzakizafar/Electric-Vehicle-Analysis-Dashboard.git
 ```
 
-### 2. Open the project folder
+### 2️⃣ Open the project directory
 
 ```bash
 cd Electric-Vehicle-Analysis-Dashboard
 ```
 
-### 3. Install Microsoft Power BI Desktop
+### 3️⃣ Install Microsoft Power BI Desktop
 
-Download and install **Microsoft Power BI Desktop** if it is not already installed.
+Install **Microsoft Power BI Desktop** if it is not already available on your computer.
 
-### 4. Open the dashboard
+### 4️⃣ Open the Power BI dashboard
 
-Locate the `.pbix` file and open it using Power BI Desktop.
+Locate the `.pbix` file and open it using Microsoft Power BI Desktop.
 
-### 5. Explore the dashboard
+### 5️⃣ Explore the dashboard
 
 Use the available:
 
 * Filters
 * Slicers
+* KPI cards
 * Charts
 * Maps
-* KPI cards
 
-to interact with the dashboard and explore the electric vehicle data.
+to interact with the dashboard and explore electric vehicle trends.
 
 ---
 
 ## 🎯 Skills Demonstrated
 
-This project demonstrates knowledge and practical experience in:
+<div align="center">
 
-* Data Analysis
-* Data Cleaning
-* Data Transformation
-* Exploratory Data Analysis
-* Microsoft Power BI
-* Power Query
-* DAX
-* Data Modeling
-* KPI Development
-* Interactive Dashboard Design
-* Data Visualization
-* Business Intelligence
-* Data Storytelling
+`Power BI` • `Power Query` • `DAX` • `Data Analytics` • `Data Cleaning`
+
+`Data Transformation` • `Data Modeling` • `Data Visualization`
+
+`Dashboard Development` • `Business Intelligence` • `Data Storytelling`
+
+</div>
 
 ---
 
 ## 🔮 Future Improvements
 
-The following improvements can be added in the future:
-
-* Add year-over-year EV growth analysis
-* Add manufacturer market-share analysis
-* Include electric range comparisons
-* Add advanced drill-through pages
-* Add tooltip pages for detailed insights
-* Include forecasting for future EV adoption
-* Add vehicle price analysis
-* Improve dashboard navigation
-* Add additional interactive filters
-* Publish the dashboard using Power BI Service
-* Add more recent electric vehicle data
+* 📈 Add year-over-year EV growth analysis
+* 🔮 Include forecasting for future EV adoption
+* 🏭 Add manufacturer market-share analysis
+* 📏 Create detailed electric-range comparisons
+* 🔍 Add drill-through analysis pages
+* 💬 Add customized tooltip pages
+* 🧭 Improve dashboard navigation
+* ☁️ Publish the dashboard using Power BI Service
+* 📊 Add more recent electric vehicle data
 
 ---
 
-## 👨‍💻 Author
+<div align="center">
 
-**Md Zaki Zafar**
+## 👨‍💻 Developed By
 
-B.Tech – Computer Science and Engineering
-Data Science Specialization
-Lovely Professional University
+### Md Zaki Zafar
 
-GitHub: https://github.com/mdzakizafar
+**B.Tech – Computer Science and Engineering**
+**Data Science Specialization**
+**Lovely Professional University**
 
----
+<br>
 
-## 🤝 Contributions
+[![GitHub](https://img.shields.io/badge/GitHub-mdzakizafar-181717?style=for-the-badge\&logo=github)](https://github.com/mdzakizafar)
 
-Suggestions and improvements are welcome.
+<br>
 
-To contribute:
+### ⭐ If you find this project useful, consider giving the repository a star!
 
-1. Fork the repository.
-2. Create a new branch.
-3. Make the required improvements.
-4. Commit your changes.
-5. Push the branch to GitHub.
-6. Create a Pull Request.
-
----
-
-## ⭐ Support
-
-If you find this Electric Vehicle Analysis Dashboard useful, consider giving the repository a ⭐.
-
-Thank you for visiting the project!
+</div>
